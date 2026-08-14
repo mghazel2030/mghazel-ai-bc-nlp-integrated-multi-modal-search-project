@@ -1,4 +1,4 @@
-# Lesson 13 -- Multimodal Semantic Image Search with OpenAI, ChromaDB and Streamlit
+# NLP - Multimodal Semantic Image Search with OpenAI, ChromaDB and Streamlit
 
 **Mohsen Ghazel | August 2026**
 
@@ -92,12 +92,6 @@ jupyter notebook
 Open:
 
     nlp_integrated_multi_modal_project.ipynb
-
-## Running the Streamlit Application
-
-``` bash
-streamlit run app.py
-```
 
 ## Semantic Search Pipeline
 
