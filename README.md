@@ -1,4 +1,4 @@
-# NLP - Multimodal Semantic Image Search with OpenAI, ChromaDB and Streamlit
+# NLP: Multimodal Semantic Image Search with OpenAI, ChromaDB and Streamlit
 
 **Mohsen Ghazel | August 2026**
 
